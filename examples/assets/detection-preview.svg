@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+  <title id="title">Illustrative YOLO object-detection preview</title>
+  <desc id="description">A stylized street scene with example detection boxes around a car and a person.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#142b49"/>
+      <stop offset="1" stop-color="#4f7891"/>
+    </linearGradient>
+    <linearGradient id="road" x2="0" y2="1">
+      <stop offset="0" stop-color="#394554"/>
+      <stop offset="1" stop-color="#202b38"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="9"/>
+      <feOffset dy="7"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.35"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" rx="28" fill="#0b1220"/>
+  <rect x="22" y="22" width="1156" height="676" rx="20" fill="#111c2c" stroke="#29384b" stroke-width="2"/>
+  <circle cx="60" cy="58" r="8" fill="#ff6b6b"/>
+  <circle cx="88" cy="58" r="8" fill="#ffd166"/>
+  <circle cx="116" cy="58" r="8" fill="#52d273"/>
+  <text x="600" y="67" text-anchor="middle" fill="#e8eef7" font-family="Arial, sans-serif" font-size="21" font-weight="700">OpenCV-YOLO-VisionLab</text>
+  <rect x="932" y="39" width="210" height="38" rx="19" fill="#28384c"/>
+  <circle cx="953" cy="58" r="6" fill="#f3b84b"/>
+  <text x="1039" y="64" text-anchor="middle" fill="#dbe6f3" font-family="Arial, sans-serif" font-size="13" letter-spacing="1.2">DETECTION PREVIEW</text>
+
+  <g transform="translate(48 102)">
+    <rect width="1104" height="548" rx="14" fill="url(#sky)"/>
+    <circle cx="920" cy="112" r="45" fill="#ffd98b" opacity=".85"/>
+    <path d="M0 278 138 194 255 269 377 160 495 262 630 185 752 264 889 174 1104 286V390H0Z" fill="#687f8c" opacity=".55"/>
+
+    <g fill="#28394a">
+      <path d="M0 248h122v164H0z"/>
+      <path d="M82 220h120v192H82z"/>
+      <path d="M185 270h124v142H185z"/>
+      <path d="M836 245h112v167H836z"/>
+      <path d="M923 207h133v205H923z"/>
+      <path d="M1036 258h68v154h-68z"/>
+    </g>
+    <g fill="#f3c66d" opacity=".72">
+      <path d="M18 272h17v24H18zm42 0h17v24H60zm-42 45h17v24H18zm42 0h17v24H60z"/>
+      <path d="M108 246h17v25h-17zm46 0h17v25h-17zm-46 46h17v25h-17zm46 0h17v25h-17z"/>
+      <path d="M861 273h16v23h-16zm43 0h16v23h-16zm-43 43h16v23h-16zm43 0h16v23h-16z"/>
+      <path d="M951 234h18v26h-18zm49 0h18v26h-18zm-49 47h18v26h-18zm49 0h18v26h-18z"/>
+    </g>
+
+    <path d="M0 374 1104 374V548H0Z" fill="url(#road)"/>
+    <path d="M0 374h1104v18H0z" fill="#6a7981" opacity=".6"/>
+    <path d="M545 408h18v54h-18zm0 91h18v43h-18z" fill="#f2d89a" opacity=".85"/>
+    <path d="M132 548 470 374h16L233 548zm714 0L610 374h17l270 174z" fill="#d4dce4" opacity=".25"/>
+
+    <ellipse cx="451" cy="496" rx="173" ry="25" fill="#101722" opacity=".55"/>
+    <g filter="url(#shadow)">
+      <path d="M307 441 339 382q9-17 30-22l72-13q18-3 32 10l57 56 41 13q18 6 22 24l7 34H291l3-25q2-12 13-18z" fill="#397fba" stroke="#a9d8f4" stroke-width="3"/>
+      <path d="m370 378 68-13q14-2 23 7l37 38H349z" fill="#b9d8e6" opacity=".95"/>
+      <path d="m461 365 38 3 35 42h-70z" fill="#8eb8ce"/>
+      <path d="M307 441h266l14 19H297z" fill="#2c6696"/>
+      <circle cx="356" cy="482" r="28" fill="#182330" stroke="#aab9c5" stroke-width="7"/>
+      <circle cx="514" cy="482" r="28" fill="#182330" stroke="#aab9c5" stroke-width="7"/>
+      <rect x="300" y="436" width="20" height="13" rx="5" fill="#ffe2a6"/>
+      <rect x="551" y="436" width="17" height="13" rx="5" fill="#ff8274"/>
+    </g>
+
+    <ellipse cx="854" cy="505" rx="60" ry="14" fill="#101722" opacity=".5"/>
+    <g fill="#202c39" stroke="#111a24" stroke-width="3">
+      <circle cx="854" cy="296" r="27" fill="#d9a77f"/>
+      <path d="M828 326q26-18 52 0l17 87-18 7-5 68h-22l-5-57-10 57h-23l5-79-18-47q-5-20 27-36z"/>
+      <path d="m823 342-31 70 15 8 38-59zm55 3 33 60-15 9-39-51z"/>
+      <path d="M832 481h24v35h-32zm25 0h23l15 33h-31z"/>
+    </g>
+    <path d="M834 273q20-25 43 2l-4 9h-41z" fill="#1b2532"/>
+
+    <rect x="286" y="339" width="302" height="181" rx="4" fill="none" stroke="#73e6a1" stroke-width="4"/>
+    <rect x="286" y="309" width="166" height="30" rx="5" fill="#27ae70"/>
+    <text x="300" y="330" fill="#071d15" font-family="Arial, sans-serif" font-size="17" font-weight="700">car  0.94</text>
+
+    <rect x="779" y="257" width="154" height="271" rx="4" fill="none" stroke="#73e6a1" stroke-width="4"/>
+    <rect x="779" y="227" width="190" height="30" rx="5" fill="#27ae70"/>
+    <text x="793" y="248" fill="#071d15" font-family="Arial, sans-serif" font-size="17" font-weight="700">person  0.91</text>
+
+    <rect x="18" y="18" width="198" height="36" rx="18" fill="#101a27" opacity=".82"/>
+    <circle cx="39" cy="36" r="6" fill="#73e6a1"/>
+    <text x="55" y="41" fill="#eaf3fb" font-family="Arial, sans-serif" font-size="13">2 objects detected</text>
+  </g>
+
+  <text x="600" y="680" text-anchor="middle" fill="#a9b8c9" font-family="Arial, sans-serif" font-size="14">Illustrative mock-up — detection boxes are examples, not model predictions</text>
+</svg>
