@@ -2,6 +2,23 @@
 
 Install the project first with `python -m pip install -e .`.
 
+## Run the bundled bus demo
+
+The repository includes the sample input photo at `examples/assets/bus.jpg`.
+Run the detector on it with:
+
+```bash
+visionlab \
+  --source examples/assets/bus.jpg \
+  --output outputs/bus-demo \
+  --device cpu \
+  --conf 0.25
+```
+
+The annotated output is saved to
+`outputs/bus-demo/predictions/bus.jpg`. The checked-in result shown in the
+project README was generated with this command and YOLO11n.
+
 ## Detect objects in an image
 
 ```bash
