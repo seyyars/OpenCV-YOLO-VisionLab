@@ -56,6 +56,9 @@ visionlab \
 The equivalent module invocation is `python -m opencv_yolo_visionlab`. By
 default, annotated media is stored under `outputs/predictions/`.
 
+Runnable examples for the Python API, images, videos, and webcams are in
+[`examples/`](examples/).
+
 ## Development
 
 Run the unit tests with:
